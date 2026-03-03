@@ -1,0 +1,27 @@
+# 설정파일 (비밀번호 포함)
+config.ini
+strategy_profiles.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 가상환경
+venv/
+env/
+.env
